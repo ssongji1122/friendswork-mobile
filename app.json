@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "FriendsWork",
+    "slug": "friendswork",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4F46E5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "kr.co.friendspick.work",
+      "infoPlist": {
+        "NSCameraUsageDescription": "발주서/상품 촬영 및 바코드 스캔에 카메라가 필요합니다.",
+        "NSPhotoLibraryUsageDescription": "발주서/상품 이미지 업로드에 사진첩 접근이 필요합니다."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4F46E5"
+      },
+      "package": "kr.co.friendspick.work",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ],
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "발주서/상품 촬영 및 바코드 스캔에 카메라가 필요합니다."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "발주서/상품 이미지 업로드에 사진첩 접근이 필요합니다."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "friendswork"
+      }
+    }
+  }
+}
